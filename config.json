@@ -1,6 +1,6 @@
 {
  "sources": [
-  "https://gh-proxy.org/github.com/q1017673817/iptvz/blob/main/zubo_all.txt"
+  "https://gh-proxy.org/github.com/q1017673817/iptvz/blob/main/zubo_all.m3u"
  ],
  "max_candidates_per_channel": 10,
  "keep_best_per_channel": 3,
