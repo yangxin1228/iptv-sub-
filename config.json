@@ -6,7 +6,7 @@
  "keep_best_per_channel": 3,
  "probe_timeout": 4,
  "probe_bytes": 2500000,
- "threads": 20,
+ "threads": 60,
  "groups": {
   "cctv": "央视频道",
   "satellite": "卫视频道",
@@ -15,13 +15,8 @@
  "other_policy": "whitelist",
  "other_whitelist": [
   "湖南经视",
-  "湖南都市",
-  "江苏城市",
-  "深圳都市",
-  "大湾区卫视",
-  "厦门卫视",
-  "南方卫视",
-  "福建海峡卫视",
+  "金鹰纪实",
+  "湖南国际频道",
   "金鹰卡通",
   "卡酷少儿",
   "优漫卡通",
@@ -31,9 +26,6 @@
   "天元围棋",
   "快乐垂钓",
   "凤凰资讯",
-  "东莞新闻综合",
-  "甘孜综合",
-  "番禺综合"
  ],
  "pattern_sources": [
   {
