@@ -1,107 +1,29 @@
 {
- "sources": [
-  "https://gh-proxy.org/github.com/q1017673817/iptvz/blob/main/zubo_all.m3u"
- ],
- "max_candidates_per_channel": 60,
- "keep_best_per_channel": 3,
- "probe_timeout": 4,
- "probe_bytes": 2500000,
- "threads": 60,
- "groups": {
-  "cctv": "央视频道",
-  "satellite": "卫视频道",
-  "other": "其他频道"
- },
- "other_policy": "whitelist",
- "other_whitelist": [
-  "湖南经视",
-  "金鹰纪实",
-  "湖南国际频道",
-  "金鹰卡通",
-  "卡酷少儿",
-  "优漫卡通",
-  "炫动卡通",
-  "CHC家庭影院",
-  "CHC动作电影",
-  "天元围棋",
-  "快乐垂钓",
-  "凤凰资讯",
- ],
- "pattern_sources": [
-  {
-   "note": "txiptv 央视整套 CDN（实测 1-15 全通、AAC）",
-   "template": "http://124.165.251.82:85/tsfile/live/%04d_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "map": {
-    "1": "CCTV-1",
-    "2": "CCTV-2",
-    "3": "CCTV-3",
-    "4": "CCTV-4",
-    "5": "CCTV-5",
-    "6": "CCTV-6",
-    "7": "CCTV-7",
-    "8": "CCTV-8",
-    "9": "CCTV-9",
-    "10": "CCTV-10",
-    "11": "CCTV-11",
-    "12": "CCTV-12",
-    "13": "CCTV-13",
-    "14": "CCTV-14",
-    "15": "CCTV-15"
-   }
+  "sources": [
+    "https://gh-proxy.org/github.com/q1017673817/iptvz/blob/main/zubo_all.m3u"
+  ],
+  "max_candidates_per_channel": 60,
+  "keep_best_per_channel": 3,
+  "probe_timeout": 4,
+  "probe_bytes": 2500000,
+  "threads": 60,
+  "groups": {
+    "cctv": "央视频道",
+    "satellite": "卫视频道",
+    "other": "其他频道"
   },
-  {
-   "note": "备用节点（部分台可用）",
-   "template": "http://222.169.85.8:9901/tsfile/live/%04d_1.m3u8?key=txiptv&playlive=1&authid=0",
-   "map": {
-    "1": "CCTV-1",
-    "2": "CCTV-2",
-    "15": "CCTV-15",
-    "17": "CCTV-17"
-   }
-  },
-  {
-   "note": "实测稳定卫视固定源（境外服务器探测不到国内源，固定保留）",
-   "template": "{url}",
-   "names": {
-    "辽宁卫视": "http://61.136.172.236:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "吉林卫视": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "浙江卫视": "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-    "湖南卫视": "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSwyNTUuMjU1LjI1NS4yNTUsMTAuMTAuNjAuMTM2LDEzMzQ0LDMxMjE0ODAwMDAsQUFDQyBoaWdoLzEyODAsMCwxLDAsMCwwLDAwMDAwMCwsMQw&srctype=tX",
-    "黑龙江卫视": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8",
-    "金鹰卡通": "http://125.43.249.76:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "凤凰资讯": "http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv",
-    "东莞新闻综合": "http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv",
-    "甘孜综合": "http://tv.drs.ganzitv.com:8100/channellive/gztv.flv",
-    "番禺综合": "http://video.epaper.pybtv.cn:8080/live/rtmp_live_demo.flv",
-    "CCTV-1": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
-    "CCTV-1编译": "https://liveplay-srs.voc.com.cn/hls/tv/168_e04f1e.m3u8"
-   },
-   "keep": true
-  },
-  {
-   "note": "v1.9 原版央视实测源（合并进现有频道源池）",
-   "template": "{url}",
-   "names": {
-    "CCTV-1": "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8",
-    "CCTV-2": "http://107.150.60.122/live/cctv2hd.m3u8",
-    "CCTV-3": "http://74.91.26.218:82/live/cctv3hd.m3u8",
-    "CCTV-4": "http://107.150.60.122/live/cctv4hd.m3u8",
-    "CCTV-5": "http://gmxw.7766.org:808/hls/93/index.m3u8",
-    "CCTV-5+": "http://120.76.248.139/live/bfgd/4200000246.m3u8",
-    "CCTV-6": "http://198.204.228.26/live/cctv6hd.m3u8",
-    "CCTV-7": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
-    "CCTV-8": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "CCTV-9": "https://xykt-fix.github.io/Y77.m3u8",
-    "CCTV-10": "http://74.91.26.218:82/live/cctv10hd.m3u8",
-    "CCTV-11": "http://74.91.26.218:82/live/cctv11hd.m3u8",
-    "CCTV-12": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-    "CCTV-13": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
-    "CCTV-15": "http://gmxw.7766.org:808/hls/102/index.m3u8",
-    "CCTV-16": "http://gmxw.7766.org:808/hls/169/index.m3u8",
-    "CCTV-17": "http://74.91.26.218:82/live/cctv17hd.m3u8",
-    "CCTV-14": "http://204.12.221.218:8181/3m1080p/cctv14.m3u8"
-   },
-   "keep": true
-  }
- ]
+  "other_policy": "whitelist",
+  "other_whitelist": [
+    "湖南经视",
+    "金鹰纪实",
+    "湖南国际频道",
+    "金鹰卡通",
+    "优漫卡通",
+    "炫动卡通",
+    "CHC家庭影院",
+    "CHC动作电影",
+    "天元围棋",
+    "快乐垂钓",
+    "凤凰资讯"
+  ]
 }
