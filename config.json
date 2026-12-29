@@ -1,18 +1,12 @@
 {
  "sources": [
-  "https://gh-proxy.com/raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
-  "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
-  "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
-  "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u",
-  "https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u",
-  "https://cdn.jsdelivr.net/gh/wwb521/live@main/tv.m3u",
-  "https://raw.gitmirror.com/Guovin/iptv-api/gd/output/result.m3u"
+  "https://gh-proxy.org/github.com/q1017673817/iptvz/blob/main/zubo_all.txt"
  ],
  "max_candidates_per_channel": 10,
  "keep_best_per_channel": 3,
- "probe_timeout": 6,
- "probe_bytes": 1500000,
- "threads": 60,
+ "probe_timeout": 4,
+ "probe_bytes": 2500000,
+ "threads": 20,
  "groups": {
   "cctv": "央视频道",
   "satellite": "卫视频道",
@@ -20,8 +14,6 @@
  },
  "other_policy": "whitelist",
  "other_whitelist": [
-  "广东珠江",
-  "广东体育",
   "湖南经视",
   "湖南都市",
   "江苏城市",
